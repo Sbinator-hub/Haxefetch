@@ -59,7 +59,9 @@ class XdgSession {
                     case _ if (upper.contains("MIRACLE")  || upper.contains("MIRACLE-WM") ): return "Miracle";
                     case _ if (upper.contains("RIVER") ): return Configuration.sessionVersion ? formatVersion("River", "river", ["-version"]) : "River";
                     case _ if (upper.contains("LABWC") ): return Configuration.sessionVersion ? formatVersion("LabWC", "labwc", ["--version"]) : "LabWC";
+                    case _ if (upper.contains("OXWC")): return Configuration.sessionVersion ? formatVersion("OXWC", "oxwc", ["--version"]) : "OXWC";
                     case _ if (upper.contains("VOLARE")): return Configuration.sessionVersion ? formatVersion("Volare", "volare", ["--version"]) : "Volare"; 
+                    case _ if (upper.contains("UMBRIEL")): return Configuration.sessionVersion ? formatVersion("Umbriel", "umbriel", ["--version"]) : "Umbriel";
                     case _ if (upper.contains("WAYFIRE") ): return Configuration.sessionVersion ? formatVersion("Wayfire", "wayfire", ["--version"]) : "Wayfire";
                     case _ if (upper.contains("WESTON") ): return Configuration.sessionVersion ? formatVersion("Weston", "weston", ["--version"]) : "Weston"; 
                     case _ if (upper.contains("XFWL") ): return "XFWL";
@@ -129,6 +131,8 @@ class XdgSession {
             "river" => "River",
             "labwc" => "LabWC",
             "volare" => "Volare",
+            "oxwc" => "OXWC", // Tony Banters our beloved
+            "umbriel-wc" => "Umbriel",
             "wayfire" => "Wayfire",
             "xfwl" => "XFWL",
 
