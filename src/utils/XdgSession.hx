@@ -48,50 +48,51 @@ class XdgSession {
 
                 switch (upper) {
                     // Wayland
-                    case _ if (upper.contains("KWIN")  || upper.contains("KDE")  || upper.contains("PLASMA") ): return "KWin";
-                    case _ if (upper.contains("MUTTER")  || upper.contains("GNOME")  || upper.contains("BUDGIE") ): return "Mutter";
-                    case _ if (upper.contains("COSMIC-COMP")  || upper.contains("COSMIC") ): return "Cosmic Comp";
-                    case _ if (upper.contains("SWAY") ): return Configuration.sessionVersion ? formatVersion("Sway", "sway", ["--version"]) : "Sway";
-                    case _ if (upper.contains("HYPRLAND") ): return Configuration.sessionVersion ? formatVersion("Hyprland", "Hyprland", ["--version"]) : "Hyprland";
-                    case _ if (upper.contains("NIRI") ): return Configuration.sessionVersion ? formatVersion("Niri", "niri", ["--version"]) : "Niri";
-                    case _ if (upper.contains("MANGO") ): return Configuration.sessionVersion ? formatVersion("Mango", "mango", ["-v"]) : "Mango";
-                    case _ if (upper.contains("DWL") ): return Configuration.sessionVersion ? formatVersion("DWL", "dwl", ["-v"]) : "DWL";
-                    case _ if (upper.contains("MIRACLE")  || upper.contains("MIRACLE-WM") ): return "Miracle";
-                    case _ if (upper.contains("RIVER") ): return Configuration.sessionVersion ? formatVersion("River", "river", ["-version"]) : "River";
-                    case _ if (upper.contains("LABWC") ): return Configuration.sessionVersion ? formatVersion("LabWC", "labwc", ["--version"]) : "LabWC";
+                    case _ if (upper.contains("KWIN")  || upper.contains("KDE")  || upper.contains("PLASMA")): return "KWin";
+                    case _ if (upper.contains("MUTTER")  || upper.contains("GNOME")  || upper.contains("BUDGIE")): return "Mutter";
+                    case _ if (upper.contains("COSMIC-COMP")  || upper.contains("COSMIC")): return "Cosmic Comp";
+                    case _ if (upper.contains("SWAY")): return Configuration.sessionVersion ? formatVersion("Sway", "sway", ["--version"]) : "Sway";
+                    case _ if (upper.contains("HYPRLAND")): return Configuration.sessionVersion ? formatVersion("Hyprland", "Hyprland", ["--version"]) : "Hyprland";
+                    case _ if (upper.contains("NIRI")): return Configuration.sessionVersion ? formatVersion("Niri", "niri", ["--version"]) : "Niri";
+                    case _ if (upper.contains("MANGO")): return Configuration.sessionVersion ? formatVersion("Mango", "mango", ["-v"]) : "Mango";
+                    case _ if (upper.contains("DWL")): return Configuration.sessionVersion ? formatVersion("DWL", "dwl", ["-v"]) : "DWL";
+                    case _ if (upper.contains("MIRACLE")  || upper.contains("MIRACLE-WM")): return "Miracle";
+                    case _ if (upper.contains("RIVER")): return Configuration.sessionVersion ? formatVersion("River", "river", ["-version"]) : "River";
+                    case _ if (upper.contains("LABWC")): return Configuration.sessionVersion ? formatVersion("LabWC", "labwc", ["--version"]) : "LabWC";
                     case _ if (upper.contains("OXWC")): return Configuration.sessionVersion ? formatVersion("OXWC", "oxwc", ["--version"]) : "OXWC";
                     case _ if (upper.contains("VOLARE")): return Configuration.sessionVersion ? formatVersion("Volare", "volare", ["--version"]) : "Volare"; 
                     case _ if (upper.contains("UMBRIEL")): return Configuration.sessionVersion ? formatVersion("Umbriel", "umbriel", ["--version"]) : "Umbriel";
-                    case _ if (upper.contains("WAYFIRE") ): return Configuration.sessionVersion ? formatVersion("Wayfire", "wayfire", ["--version"]) : "Wayfire";
-                    case _ if (upper.contains("WESTON") ): return Configuration.sessionVersion ? formatVersion("Weston", "weston", ["--version"]) : "Weston"; 
-                    case _ if (upper.contains("XFWL") ): return "XFWL";
+                    case _ if (upper.contains("QUARKWM")): return Configuration.sessionVersion ? formatVersion("QuarkWM", "quarkwm", ["--version"]) : "QuarkWM";
+                    case _ if (upper.contains("WAYFIRE")): return Configuration.sessionVersion ? formatVersion("Wayfire", "wayfire", ["--version"]) : "Wayfire";
+                    case _ if (upper.contains("WESTON")): return Configuration.sessionVersion ? formatVersion("Weston", "weston", ["--version"]) : "Weston"; 
+                    case _ if (upper.contains("XFWL")): return "XFWL";
 
                     // X11/Xorg
                     case _ if (upper.contains("XFCE") ): return "Xfwm4";
                     case _ if (upper.contains("TWIN")  || upper.contains("TDE")  || upper.contains("TRINITY") ): return "TWin";
                     case _ if (upper.contains("MUFFIN")  || upper.contains("CINNAMON")  || upper.contains("X-CINNAMON") ): return "Muffin";
                     case _ if (upper.contains("MARCO")  || upper.contains("MATE") ): return "Marco";
-                    case _ if (upper.contains("METACITY") ): return "Metacity";
+                    case _ if (upper.contains("METACITY")): return "Metacity";
                     case _ if (upper.contains("OPENBOX")  || upper.contains("LXQT")  || upper.contains("LXDE") ): return Configuration.sessionVersion ? formatVersion("OpenBox", "openbox", ["--version"]) : "OpenBox";
-                    case _ if (upper.contains("BLACKBOX") ): return Configuration.sessionVersion ? formatVersion("BlackBox", "blackbox", ["-version"]) : "BlackBox";
-                    case _ if (upper.contains("FLUXBOX") ): return Configuration.sessionVersion ? formatVersion("FluxBox", "fluxbox", ["-version"]) : "FluxBox";
-                    case _ if (upper.contains("AWESOME") ): return Configuration.sessionVersion ? formatVersion("Awesome", "awesome", ["--version"]) : "Awesome";
-                    case _ if (upper.contains("BSPWM") ): return Configuration.sessionVersion ? formatVersion("Bspwm", "bspwm", ["--version"]) : "Bspwm";
-                    case _ if (upper.contains("DWM") ): return Configuration.sessionVersion ? formatVersion("DWM", "dwm", ["--version"]) : "DWM";
-                    case _ if (upper.contains("DTWM")  || upper.contains("CDE") ): return "DTWM";
-                    case _ if (upper.contains("E13") ): return "E13";
-                    case _ if (upper.contains("ENLIGHTENMENT") ): return "Enligthtenment";
-                    case _ if (upper.contains("I3") ): return Configuration.sessionVersion ? formatVersion("i3", "i3", ["--version"]) : "i3";
-                    case _ if (upper.contains("ICEWM") ): return Configuration.sessionVersion ? formatVersion("IceWM", "icewm", ["--version"]) : "IceWM"; // R.I.P Marko
+                    case _ if (upper.contains("BLACKBOX")): return Configuration.sessionVersion ? formatVersion("BlackBox", "blackbox", ["-version"]) : "BlackBox";
+                    case _ if (upper.contains("FLUXBOX")): return Configuration.sessionVersion ? formatVersion("FluxBox", "fluxbox", ["-version"]) : "FluxBox";
+                    case _ if (upper.contains("AWESOME")): return Configuration.sessionVersion ? formatVersion("Awesome", "awesome", ["--version"]) : "Awesome";
+                    case _ if (upper.contains("BSPWM")): return Configuration.sessionVersion ? formatVersion("Bspwm", "bspwm", ["--version"]) : "Bspwm";
+                    case _ if (upper.contains("DWM")): return Configuration.sessionVersion ? formatVersion("DWM", "dwm", ["--version"]) : "DWM";
+                    case _ if (upper.contains("DTWM")  || upper.contains("CDE")): return "DTWM";
+                    case _ if (upper.contains("E13")): return "E13";
+                    case _ if (upper.contains("ENLIGHTENMENT")): return "Enligthtenment";
+                    case _ if (upper.contains("I3")): return Configuration.sessionVersion ? formatVersion("i3", "i3", ["--version"]) : "i3";
+                    case _ if (upper.contains("ICEWM")): return Configuration.sessionVersion ? formatVersion("IceWM", "icewm", ["--version"]) : "IceWM"; // R.I.P Marko
                     case _ if (upper.contains("HERBSTLUFTWM") ): return Configuration.sessionVersion ? formatVersion("HerbstluftWM", "herbstluftwm", ["--version"]) : "HerbstluftWM"; 
                     case _ if (upper.contains("NSCDE")  || upper.contains("FVWM") ): return "FVWM";
-                    case _ if (upper.contains("OXWM") ): return Configuration.sessionVersion ? formatVersion("OXWM", "oxwm", ["--version"]) : "OXWM"; // Tony Banters my beloved guy
-                    case _ if (upper.contains("PEKWM") ): return Configuration.sessionVersion ? formatVersion("PekWM", "pekwm", ["--version"]) : "PekWM";
-                    case _ if (upper.contains("SXWM") ): return Configuration.sessionVersion ? formatVersion("SXWM", "sxwm", ["--version"]) : "SXWM";
-                    case _ if (upper.contains("QTILE") ): return Configuration.sessionVersion ? formatVersion("QTile", "qtile", ["--version"]) : "QTile";
-                    case _ if (upper.contains("XMONAD") ): return Configuration.sessionVersion ? formatVersion("XMonad", "xmonad", ["--version"]) : "XMonad";
-                    case _ if (upper.contains("VXWM") ): return "VXWM";
-                    case _ if (upper.contains("WINDOWMAKER") ): return Configuration.sessionVersion ? formatVersion("WindowMaker", "wmaker", ["--version"]) : "WindowMaker";
+                    case _ if (upper.contains("OXWM")): return Configuration.sessionVersion ? formatVersion("OXWM", "oxwm", ["--version"]) : "OXWM"; // Tony Banters my beloved guy
+                    case _ if (upper.contains("PEKWM")): return Configuration.sessionVersion ? formatVersion("PekWM", "pekwm", ["--version"]) : "PekWM";
+                    case _ if (upper.contains("SXWM")): return Configuration.sessionVersion ? formatVersion("SXWM", "sxwm", ["--version"]) : "SXWM";
+                    case _ if (upper.contains("QTILE")): return Configuration.sessionVersion ? formatVersion("QTile", "qtile", ["--version"]) : "QTile";
+                    case _ if (upper.contains("XMONAD")): return Configuration.sessionVersion ? formatVersion("XMonad", "xmonad", ["--version"]) : "XMonad";
+                    case _ if (upper.contains("VXWM")): return "VXWM";
+                    case _ if (upper.contains("WINDOWMAKER")): return Configuration.sessionVersion ? formatVersion("WindowMaker", "wmaker", ["--version"]) : "WindowMaker";
 
                     default: return null;
                 }
@@ -132,8 +133,9 @@ class XdgSession {
             "labwc" => "LabWC",
             "volare" => "Volare",
             "oxwc" => "OXWC", // Tony Banters our beloved
-            "umbriel-wc" => "Umbriel",
             "wayfire" => "Wayfire",
+            "umbriel-wc" => "Umbriel",
+            "quarkwm" => "QuarkWM",
             "xfwl" => "XFWL",
 
             // X11/Xorg
